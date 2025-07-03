@@ -1,5 +1,5 @@
 ## DIVA - Bone Transfer Tools
-Ex Data（追加ボーン）を簡単に移植するためのツール。 
+Ex Data（追加ボーン）を簡単に移植するためのツール。  
 **Nパネル「DIVA」タブ** の **Bone Transfer Tools** セクションで実行できます。  
 blender4.x系では一部動作が不安定です。
 
