@@ -1,4 +1,4 @@
-## DIVA - MeshWeightReflector
+## DIVA - Mesh Weight Reflector
 選択したメッシュの鏡像反転版を作成するアドオンです。DIVA独自の左右識別名も反転に対応しています。  
 Splite Mirror Weightの後継アドオンです。
 
