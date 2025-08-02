@@ -38,39 +38,38 @@ Splite Mirror Weightの後継アドオンです。
 ---  
 
 ## DIVA - Mesh Weight Reflector(English)  
-This addon creates a reflected version of the selected mesh.  
-It supports inversion of DIVA-style left/right identifiers.  
-This is the successor to Splite Mirror Weight.
+This addon creates a **reflected version of the selected mesh**. It also supports inversion of DIVA-style **left/right identifiers**.  
+It is the successor to **Splite Mirror Weight**.
 
-### How to Use  
-1. Select the object that you want to create a reflected version of.  
-2. Choose an identifier set from the dropdown to detect left/right identifiers in vertex groups.  
-   - For DIVA models, the default set is sufficient.  
-   - To add your own identifier names, open the addon preferences and edit the settings.  
-     - Click the gear icon to open the Preferences panel.  
-3. Configure options as needed.  
-   - By default, “Duplicate and Reflect” is enabled.  
-     - If enabled, the selected object remains unchanged and a reflected duplicate is created.  
-     - If disabled, the selected object itself will be directly reflected.  
-   - To perform regular symmetry instead of reflection, enable “Symmetry Mode.”  
-     - If “Merge Center” is enabled and a threshold is set, vertices near X=0 will be merged at runtime.  
-4. In the “DIVA” tab of the N Panel, click the “Reflect Mesh Weights” button under the Mesh Weight Reflector section.  
-5. Based on the settings, a reflected version of the original object will be created, and the vertex group names will be renamed using the selected identifier set.
+### **How to Use**  
+1. **Select the object** that you want to create a reflected version of.  
+2. Choose an identifier set from the dropdown menu to detect **left/right vertex group identifiers**.  
+   - The **default set** supports DIVA models.  
+   - To add custom **left/right identifiers**, use the UI in the addon **Preferences panel**.  
+     - Click the **gear icon** to open Preferences.  
+3. Configure the options as needed.  
+   - By default, **Duplicate and Reflect** is **ON**.  
+     - When **ON**, the selected object remains unchanged, and a **reflected duplicate** is created.  
+     - When **OFF**, the selected object is **reflected directly**.  
+   - To perform **regular symmetry** (not reflection), enable **Symmetry Mode**.  
+     - If **Merge Center** is **ON** and a threshold is set, vertices near **X = 0** will be merged during execution.  
+4. In the **"DIVA" tab** of the **N Panel**, locate the **Mesh Weight Reflector** section and click **Reflect Mesh Weights**.  
+5. Based on your settings, the **original object will be reflected**, and **vertex group names** will be renamed using the selected **identifier set**.
 
-### Notes  
-- This is a reflection operation that swaps left and right sides of asymmetric meshes and renames vertex groups according to defined identifier rules.  
-  - It can be used with objects that have geometry on only one side.  
-  - In Symmetry Mode, weights are distributed symmetrically. (If weights overlap slightly near the crotch, manual adjustment may be required.)
+### **Notes**  
+- This is not symmetry merging but a **left-right reflection process** that swaps mesh sides and renames vertex groups according to **identifier rules**.  
+  - Can be used even with objects that have geometry only on one side.  
+  - In **Symmetry Mode**, weights are distributed between sides.  
+    (If slight weight distribution remains near areas like the **hip**, manual adjustment may be necessary.)
 
-### Preference Setup Notes  
-- Do not use full-width characters in set names or identifiers.  
-  Use half-width alphanumeric characters or symbols.  
-- Use the up/down arrow buttons to reorder identifier sets in the dropdown list.  
-- Click the × button to delete sets or individual identifiers.  
-- Click “Add Pair” to add new left/right identifier pairs to a set.  
-- Click “Add Identifier Set” (bottom left of the first row) to create a new identifier set.  
-- Click the “Reset” button (center of the second row) to discard all edits.  
-- Click the “Save” button (bottom right of the second row) to apply changes to the addon.  
-- Click “Restore Default Set” (bottom right of the first row) to reset the default identifiers at the top of the list.  
-- Click the “Sync” button (bottom left of the second row) to share identifier settings with other DIVA - Blender Addons.  
-  - This will copy the configuration file from this addon to other compatible addons.
+### **Preference Setup Notes**  
+- Do not use **full-width characters** in set names or identifiers. Use **half-width alphanumerics or symbols**.  
+- Use the **▲▼ buttons** to change the order of sets in the dropdown list.  
+- Click the **× button** to delete sets or individual identifiers.  
+- Use the **Add Pair** button to insert **left/right identifier pairs** into a set.  
+- Use the **Add Identifier Set** button at the **bottom left** of the first row to create a new set.  
+- Use the **Reset** button at the **center of the second row** to discard changes.  
+- Click **Save** (bottom right of the second row) to apply changes to the addon.  
+- Click **Restore Default Set** (bottom right of the first row) to recover the default identifier set at the top.  
+- Use the **Sync** button (bottom left of the second row) to synchronize identifier sets with other **DIVA - Blender Addons**.  
+  - When you click **Sync**, the identifier config file will be **copied to other addons** that use it.
