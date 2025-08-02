@@ -48,7 +48,7 @@ Verified on **Blender 3.6**.
 
 
 
-### 🧩 Included Add-ons
+### 🧩 Included Addons
 
 - **Bone Position Rotation Scale**  
   - Retrieves bone data (position, rotation, scale, and parent relationships) from Blender's armature system.  
@@ -69,7 +69,7 @@ Verified on **Blender 3.6**.
 
 
 
-## 🔧 Add-on Update Instructions
+## 🔧 Addon Update Instructions
 
 Add-ons can be checked and installed from the Blender preferences panel.
 
@@ -79,9 +79,9 @@ Add-ons can be checked and installed from the Blender preferences panel.
 - Click the **Install** button to install a selected ZIP file.
   - You can either choose a file from the update candidates list or, if none is selected, the button will open a file selection dialog.
   - After installation, please restart Blender to apply the update.
-  - The identifier configuration file will be retained, but other non-standard files in the add-on folder may be deleted during the update process.
+  - The identifier configuration file will be retained, but other non-standard files in the addon folder may be deleted during the update process.
 
-- Click **Open Add-on Folder** to view the installation directory for the add-ons.
+- Click **Open Addon Folder** to view the installation directory for the add-ons.
 
 - Specify a path in the **ZIP File Storage Path** field to browse update ZIPs from that location.
 
