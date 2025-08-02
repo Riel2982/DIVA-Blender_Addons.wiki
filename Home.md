@@ -1,6 +1,6 @@
 # DIVA-Blender_Addons
 DIVAのモデル編集に活用するBlenderアドオン集。  
-コードは **Microsoft Copilot** を使用して生成され、一部調整が加えられています。  
+コードは **Microsoft Copilot** および **ChatGPT** を使用して生成され、一部調整が加えられています。  
 **Blender 3.6** にて検証済み。
 
 - **Bone Position Rotation Scale**
@@ -8,9 +8,8 @@ DIVAのモデル編集に活用するBlenderアドオン集。
   - Saltlapse氏が公開しているコード（[GitHubリポジトリ](https://github.com/Saltlapse/Blender-Mod-Scripts)）のBlenderアドオン化。  
 
 - **Bone Rename Tools**
-  - DIVA独自の左右ボーン名規則をBlender標準機能では対応させるツール。
-  - DIVAの左右識別子を検出して**.R** **.L**形式を付与する。または取り除く。
-  - 細分化で変わってしまったボーン名・頂点グループ名をDIVAの連番規則に合わせてリネームもできる。
+  - DIVA独自のボーン規則名に合わせてリネームを行う関連ツール。
+  - リネームと同時にボーンを複製・反転・追加する機能もあり。
 
 - **Bone Transfer Tools**
   - ボーンを簡単に移植するためのツール。
@@ -34,4 +33,58 @@ DIVAのモデル編集に活用するBlenderアドオン集。
 - **ZIP保存先フォルダパス**にパスを指定すると更新ファイル候補リストから指定した場所にある各アドオンのZIPファイルを選択できるようになります。
   - **AZ**ボタンを押すとリストが名前順ソートに切り替わります。もう一度押すと逆順ソートになります。
   - **砂時計**ボタンを押すとリストが日時順ソートに切り替わります。もう一度押すと逆順ソートになります。
-  - **🔁**ボタンを押すとリストが最新のものに更新されます。リストが白紙の時もこのボタンを押してください。
+  - **🔁**ボタンを押すとリストが最新のものに更新されます。リストが白紙の時もこのボタンを押してください。  
+
+
+
+  
+  
+  
+  
+# DIVA-Blender_Addons(English)  
+A collection of Blender add-ons designed to support editing DIVA models.  
+The code was generated using **AI tools including Microsoft Copilot and ChatGPT**, with manual adjustments applied as needed.  
+Verified on **Blender 3.6**.
+
+---
+
+### 🧩 Included Add-ons
+
+- **Bone Position Rotation Scale**  
+  - Retrieves bone data (position, rotation, scale, and parent relationships) from Blender's armature system.  
+  - Packaged as a Blender add-on based on code published by Saltlapse ([GitHub repository](https://github.com/Saltlapse/Blender-Mod-Scripts)).
+
+- **Bone Rename Tools**  
+  - Renames bones to follow DIVA-specific naming conventions.  
+  - Also includes functions to duplicate, mirror, and add bones during renaming.
+
+- **Bone Transfer Tools**  
+  - Simplifies the process of transferring bones between armatures.
+
+- **Mesh Weight Reflector**  
+  - Generates a mirror-image mesh with reflected vertex weights.  
+
+- **Splite Mirror Weight**  
+  - Discontinued. The successor is **Mesh Weight Reflector**.
+
+---
+
+## 🔧 Add-on Update Instructions
+
+Add-ons can be checked and installed from the Blender preferences panel.
+
+- Click **Check for Updates** to open the GitHub releases page and review the latest versions.
+  - Look for ZIP files included in the latest release of DIVA - Blender_Addons and decide if an update is needed.
+
+- Click the **Install** button to install a selected ZIP file.
+  - You can either choose a file from the update candidates list or, if none is selected, the button will open a file selection dialog.
+  - After installation, please restart Blender to apply the update.
+  - The identifier configuration file will be retained, but other non-standard files in the add-on folder may be deleted during the update process.
+
+- Click **Open Add-on Folder** to view the installation directory for the add-ons.
+
+- Specify a path in the **ZIP File Storage Path** field to browse update ZIPs from that location.
+
+  - Click the **AZ** button to sort the list alphabetically (toggle ascending/descending).
+  - Click the **Hourglass** button to sort by modified date (toggle ascending/descending).
+  - Click the **🔁 Refresh** button to reload the list—especially useful when the list appears empty.
