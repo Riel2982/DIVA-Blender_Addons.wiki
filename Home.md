@@ -47,9 +47,6 @@ The code was generated using **AI tools including Microsoft Copilot and ChatGPT*
 Verified on **Blender 3.6**.
 
 
-
-### Included Addons
-
 - **Bone Position Rotation Scale**  
   - Retrieves bone data (position, rotation, scale, and parent relationships) from Blender's armature system.  
   - Packaged as a Blender add-on based on code published by Saltlapse ([GitHub repository](https://github.com/Saltlapse/Blender-Mod-Scripts)).
@@ -71,7 +68,7 @@ Verified on **Blender 3.6**.
 
 ## Addon Update Instructions
 
-Add-ons can be checked and installed from the Blender preferences panel.
+Addons can be checked and installed from the Blender preferences panel.
 
 - Click **Check for Updates** to open the GitHub releases page and review the latest versions.
   - Look for ZIP files included in the latest release of DIVA - Blender_Addons and decide if an update is needed.
