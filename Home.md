@@ -48,7 +48,7 @@ Verified on **Blender 3.6**.
 
 
 
-### 🧩 Included Addons
+### Included Addons
 
 - **Bone Position Rotation Scale**  
   - Retrieves bone data (position, rotation, scale, and parent relationships) from Blender's armature system.  
@@ -69,7 +69,7 @@ Verified on **Blender 3.6**.
 
 
 
-## 🔧 Addon Update Instructions
+## Addon Update Instructions
 
 Add-ons can be checked and installed from the Blender preferences panel.
 
