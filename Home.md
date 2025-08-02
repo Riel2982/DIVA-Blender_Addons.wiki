@@ -19,9 +19,7 @@ DIVAのモデル編集に活用するBlenderアドオン集。
   - 選択したメッシュの鏡像反転版を作成するツール。  
 
 - **Splite Mirror Weight**
-  - 非推奨。Mesh Weight Reflector推奨です。
-  - オリジナルを左右反転したオブジェクト（メッシュ）を作成する。
-  - ウエイトも左右反転に対応。
+  - 更新終了。後継ツールは**Mesh Weight Reflector**です。
 
 
 
