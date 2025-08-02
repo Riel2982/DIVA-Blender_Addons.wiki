@@ -36,7 +36,7 @@ DIVAのモデル編集に活用するBlenderアドオン集。
   - **🔁**ボタンを押すとリストが最新のものに更新されます。リストが白紙の時もこのボタンを押してください。  
 
 
-
+---
   
   
   
@@ -46,7 +46,7 @@ A collection of Blender add-ons designed to support editing DIVA models.
 The code was generated using **AI tools including Microsoft Copilot and ChatGPT**, with manual adjustments applied as needed.  
 Verified on **Blender 3.6**.
 
----
+
 
 ### 🧩 Included Add-ons
 
@@ -67,7 +67,7 @@ Verified on **Blender 3.6**.
 - **Splite Mirror Weight**  
   - Discontinued. The successor is **Mesh Weight Reflector**.
 
----
+
 
 ## 🔧 Add-on Update Instructions
 
