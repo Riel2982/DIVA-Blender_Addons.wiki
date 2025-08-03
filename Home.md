@@ -13,6 +13,7 @@ DIVAのモデル編集に活用するBlenderアドオン集。
 
 - **Bone Transfer Tools**
   - ボーンを簡単に移植するためのツール。
+  - 現在開発中です。
 
 - **Mesh Weight Reflector**
   - 選択したメッシュの鏡像反転版を作成するツール。  
@@ -57,6 +58,7 @@ Verified on **Blender 3.6**.
 
 - **Bone Transfer Tools**  
   - Simplifies the process of transferring bones between armatures.
+  - Currently under development.
 
 - **Mesh Weight Reflector**  
   - Generates a mirror-image mesh with reflected vertex weights.  
