@@ -1,6 +1,6 @@
 ## DIVA - Bone Position Rotation Scale  
 このアドオンは、**Blenderのアーマチュアからボーンデータ（位置・回転・スケール・親ボーン情報）を取得し、ファイルに保存する** ためのツールです。  
-サイドパネルの「DIVA」タブから使用してください。
+サイドバーの「DIVA」タブから使用してください。
 
 ### Bone Data Exporterの使い方  
 1. オブジェクトモードで **ボーンデータを取得したいアーマチュアを選択** します。  
@@ -56,7 +56,7 @@ Saltlapse氏が公開しているコード（[GitHubリポジトリ](https://git
 
 ## DIVA - Bone Position Rotation Scale(English)  
 This addon allows you to **extract bone data (position, rotation, scale, and parent bone info) from a Blender armature and save it to a file**.  
-You can easily access it from the "DIVA" tab in the N Panel.  
+You can easily access it from the "DIVA" tab in the Sidebar.  
 
 ### How to Use: Bone Data Exporter  
 1. **Select the armature** from which you want to extract bone data.  
