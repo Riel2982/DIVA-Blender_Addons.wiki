@@ -1,6 +1,6 @@
 ## DIVA - Bone Transfer Tools
 Ex Data（追加ボーン）を簡単に移植するためのツール。  
-**Nパネル「DIVA」タブ** の **Bone Transfer Tools** セクションで実行できます。  
+*Sidebar「DIVA」タブ** の **Bone Transfer Tools** セクションで実行できます。  
 各ボタンをクリックするとMESHモード・BONEモード・MULTIモードの三つのモードを切り替えられます。  
 blender4.x系で追加されたボーンコレクションの操作に対応していないため、blender4.×系で使う場合はボーンコレクションを各々で修正する必要があるかもしれません。
 
