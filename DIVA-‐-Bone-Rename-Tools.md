@@ -50,7 +50,7 @@ Blenderがミラーの時に左右を認識してくれるよう、アーマチ�
   - アーマチュアの編集モードでは、選択したボーンから左右識別子（.R / .L）を除去します。
 
 
-### プリファレンスの設定の注意事項
+### 識別子のセット編集の注意事項
 - 各セット名・識別子名に全角文字は使用できません。**半角の英数字または記号で入力**してください。
 - セット枠の左側にある▲▼ボタンでドロップダウンリストに表示されるセットの順番を変更できます。
 - 編集したセットやセットの中の識別子を削除したい時は**×**ボタンをクリックしてください。
@@ -114,14 +114,14 @@ Execute in Object Mode with the target armature selected.
   - Works on selected armatures or meshes.  
   - In Edit Mode, only selected bones will be affected.
 
-### Notes on Preference Settings  
+### Notes on Editing Identifier Sets  
 - Do not use full-width characters for set names or identifiers. Use half-width alphanumeric characters and symbols.  
 - Use ▲▼ buttons to change the display order of rule sets in the dropdown.  
 - Click the **×** button to delete individual identifiers or sets.  
-- Use the **Add Pair** button to insert new left/right identifier pairs.  
+- Use the **Add a Pair** button to insert new left/right identifier pairs.  
 - Use the **Add Identifier Set** button to create a new rule set.  
 - To discard edits, click the **Reset** button in the second row of the preference panel.  
 - To apply edits, click the **Save** button in the lower right corner.  
 - Click **Restore Default Set** to recover default rules at the top of the list.  
-- Click the **Sync** button to share identifier settings across other DIVA – Blender Addons.  
+- Click the **Synchronize** button to share identifier settings across other DIVA – Blender Addons.  
   - This copies the current identifier file into other addon's directories.
