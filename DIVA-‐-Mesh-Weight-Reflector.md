@@ -22,6 +22,8 @@ Splite Mirror Weightの後継アドオンです。
 - 左右対称化ではなく、両側にある非対称メッシュを左右で入れ替え、グループ名も左右識別子ルールに従って入れ替える鏡像反転処理です。
   - もちろん片側にしかメッシュが存在していない状態のオブジェクトにも使用できます。
   - 対称化モードで左右対称にしつつウエイトも左右で振り分けることができます。（股などウエイトが反対側にも微量分布するものは実行後に微調整してください）
+- “Reflect Mesh Weights”または”Sync Mesh Weights”を実行する際、オリジナルに特定モディファイアが付与されている場合、適用してから処理を実行します。
+  - 対象モディファイアはデータ転送・ラティス・シュリンクラップ・メッシュ変形・頂点ウエイト編集・頂点ウエイト合成・頂点ウエイト（近接）です。
 
 
 ### プリファレンスの設定の注意事項
@@ -63,6 +65,11 @@ It is the successor to **Splite Mirror Weight**.
   - Can be used even with objects that have geometry only on one side.  
   - In **Symmetry Mode**, weights are distributed between sides.  
     (If slight weight distribution remains near areas like the **hip**, manual adjustment may be necessary.)
+- When “Reflect Mesh Weights” or “Sync Mesh Weights” is executed, specific modifiers on the original mesh are applied before processing.
+  - The specific modifiers are: Data Transfer, Lattice, Shrinkwrap, Mesh Deform, Vertex Weight Edit, Vertex Weight Mix, and Vertex Weight Proximity.
+
+
+
 
 ### **Preference Setup Notes**  
 - Do not use **full-width characters** in set names or identifiers. Use **half-width alphanumerics or symbols**.  
