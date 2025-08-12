@@ -1,6 +1,6 @@
 ## DIVA - Mesh Weight Reflector
 選択したメッシュの鏡像反転版を作成するアドオンです。DIVA独自の左右識別名も反転に対応しています。  
-Splite Mirror Weightの後継アドオンです。
+
 
 ### **使い方**
 1. **鏡像反転版を作成したいオブジェクトを選択** します。
@@ -14,7 +14,7 @@ Splite Mirror Weightの後継アドオンです。
      - "**複製して反転**"がOFFだと、選択したオブジェクトが直接鏡写しのように反転します。
    - 鏡像反転ではなく対称化（普通のミラー）をしたい場合は"**対称化モード**"をONにしてください。
      - "**中央をマージ**"オプションをONにして閾値を設定すると実行時にX=0付近の頂点がマージされます。
-4. **Nパネル「DIVA」タブ** の **Mesh Weight Reflector** セクションで **Reflect Mesh Weights** ボタンで実行します。
+4. **サイドバーの「DIVA」タブ** にある **Mesh Weight Reflector** パネルで **Reflect Mesh Weights** ボタンで実行します。
    - "対称化モード"は”Sync Mesh Meights”ボタンで実行します。
 5. 設定に応じて **オリジナルオブジェクトが鏡像反転** され、ウエイト（頂点グループ名）もボーン識別子設定で選択した識別子セットを基にリネームされます。
 
@@ -42,7 +42,7 @@ Splite Mirror Weightの後継アドオンです。
 
 ## DIVA - Mesh Weight Reflector(English)  
 This addon creates a **reflected version of the selected mesh**. It also supports inversion of DIVA-style **left/right identifiers**.  
-It is the successor to **Splite Mirror Weight**.
+
 
 ### **How to Use**  
 1. **Select the object** that you want to create a reflected version of.  
@@ -51,13 +51,13 @@ It is the successor to **Splite Mirror Weight**.
    - To add custom **left/right identifiers**, use the UI in the addon **Preferences panel**.  
      - Click the **gear icon** to open Preferences.  
 3. Configure the options as needed.  
-   - By default, **Duplicate and Reflect** is **ON**.  
+   - By default, **Duplicate and Mirror** is **ON**.  
      - When **ON**, the selected object remains unchanged, and a **reflected duplicate** is created.  
      - When **OFF**, the selected object is **reflected directly**.  
    - To perform **regular symmetry** (not reflection), enable **Symmetry Mode**.  
      - If **Merge Center** is **ON** and a threshold is set, vertices near **X = 0** will be merged during execution.  
-4. In the **"DIVA" tab** of the **N Panel**, locate the **Mesh Weight Reflector** section and click **Reflect Mesh Weights**.
-   - In "Symmetry Mode", use the “Sync Mesh Weights” button to execute the operation.
+4. In the **"DIVA" tab** of the **Sidebar**, locate the **Mesh Weight Reflector** section and click **Reflect Mesh Weights**.
+   - In "Symmetry Mode", use the “Symmetrize Mesh Weights” button to execute the operation.
 5. Based on your settings, the **original object will be reflected**, and **vertex group names** will be renamed using the selected **identifier set**.
 
 ### **Notes**  
@@ -65,20 +65,20 @@ It is the successor to **Splite Mirror Weight**.
   - Can be used even with objects that have geometry only on one side.  
   - In **Symmetry Mode**, weights are distributed between sides.  
     (If slight weight distribution remains near areas like the **hip**, manual adjustment may be necessary.)
-- When “Reflect Mesh Weights” or “Sync Mesh Weights” is executed, specific modifiers on the original mesh are applied before processing.
+- When “Reflect Mesh Weights” or “Symmetrize Mesh Weights” is executed, specific modifiers on the original mesh are applied before processing.
   - The specific modifiers are: Data Transfer, Lattice, Shrinkwrap, Mesh Deform, Vertex Weight Edit, Vertex Weight Mix, and Vertex Weight Proximity.
 
 
 
 
-### **Preference Setup Notes**  
+### **Editing Identifier Sets Notes**  
 - Do not use **full-width characters** in set names or identifiers. Use **half-width alphanumerics or symbols**.  
 - Use the **▲▼ buttons** to change the order of sets in the dropdown list.  
 - Click the **× button** to delete sets or individual identifiers.  
-- Use the **Add Pair** button to insert **left/right identifier pairs** into a set.  
+- Use the **Add a Pair** button to insert **left/right identifier pairs** into a set.  
 - Use the **Add Identifier Set** button at the **bottom left** of the first row to create a new set.  
 - Use the **Reset** button at the **center of the second row** to discard changes.  
 - Click **Save** (bottom right of the second row) to apply changes to the addon.  
 - Click **Restore Default Set** (bottom right of the first row) to recover the default identifier set at the top.  
 - Use the **Sync** button (bottom left of the second row) to synchronize identifier sets with other **DIVA - Blender Addons**.  
-  - When you click **Sync**, the identifier config file will be **copied to other addons** that use it.
+  - When you click **Synchronize**, the identifier config file will be **copied to other addons** that use it.
