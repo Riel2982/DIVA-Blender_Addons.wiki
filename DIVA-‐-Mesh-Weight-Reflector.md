@@ -15,6 +15,7 @@ Splite Mirror Weightの後継アドオンです。
    - 鏡像反転ではなく対称化（普通のミラー）をしたい場合は"**対称化モード**"をONにしてください。
      - "**中央をマージ**"オプションをONにして閾値を設定すると実行時にX=0付近の頂点がマージされます。
 4. **Nパネル「DIVA」タブ** の **Mesh Weight Reflector** セクションで **Reflect Mesh Weights** ボタンで実行します。
+   - "対称化モード"は”Sync Mesh Meights”ボタンで実行します。
 5. 設定に応じて **オリジナルオブジェクトが鏡像反転** され、ウエイト（頂点グループ名）もボーン識別子設定で選択した識別子セットを基にリネームされます。
 
 ### **補足事項**
@@ -53,7 +54,8 @@ It is the successor to **Splite Mirror Weight**.
      - When **OFF**, the selected object is **reflected directly**.  
    - To perform **regular symmetry** (not reflection), enable **Symmetry Mode**.  
      - If **Merge Center** is **ON** and a threshold is set, vertices near **X = 0** will be merged during execution.  
-4. In the **"DIVA" tab** of the **N Panel**, locate the **Mesh Weight Reflector** section and click **Reflect Mesh Weights**.  
+4. In the **"DIVA" tab** of the **N Panel**, locate the **Mesh Weight Reflector** section and click **Reflect Mesh Weights**.
+   - In "Symmetry Mode", use the “Sync Mesh Weights” button to execute the operation.
 5. Based on your settings, the **original object will be reflected**, and **vertex group names** will be renamed using the selected **identifier set**.
 
 ### **Notes**  
