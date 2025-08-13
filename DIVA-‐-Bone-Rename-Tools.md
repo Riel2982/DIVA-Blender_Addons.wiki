@@ -68,7 +68,7 @@ Blenderがミラーの時に左右を認識してくれるよう、アーマチ�
 
 ## DIVA - Bone Rename Tools(English)  
 A set of utilities for adapting DIVA's unique left/right bone naming conventions to Blender's standard mirror functionality.  
-Access from the "DIVA" tab in the N Panel.
+Access from the "DIVA" tab in the Sidebar.
 
 ### Rename Selected Bones – How to Use  
 A tool for renaming a continuous bone chain using DIVA-style sequential naming.  
@@ -77,7 +77,7 @@ Execute in Edit Mode with the target bones selected.
    The starting index, numbering rule, and suffix will be populated accordingly.  
    - Alternatively, enter a base name manually. Don’t forget to select the target bone chain.  
    - You can also manually set the starting number, numbering rule, and suffix.  
-2. Optionally enable **Add terminal bones** and set the number to be added.  
+2. Optionally enable **Add bones at chain end** and set the number to be added.  
    - The count can be adjusted afterward in the operator panel.  
 3. Click the **Execute Sequential Rename** button to apply the naming to the selected bones.
 
@@ -87,7 +87,7 @@ Execute in Edit Mode with the bones to rename selected.
 1. Enter the current base name in the left box and the new name in the right box.  
    - Clicking the bone icon will auto-select the chain and extract the base name.  
 2. To remove duplicate suffixes (e.g. `.001`), check the corresponding option.  
-3. Click the **Rename with specified name** button to apply the replacement to matching bone names.
+3. Click the **Rename Bones by Specified Name** button to apply the replacement to matching bone names.
 
 ### Invert Selected Bones – How to Use  
 A tool to generate mirrored versions of selected bones.  
@@ -95,22 +95,22 @@ Execute in Edit Mode with bones selected.
 1. Choose a side-identifier rule set from the dropdown menu.  
    - Rule sets can be edited in Preferences via the gear icon.  
 2. Combine available options as needed:  
-   - **Add side identifier**: Appends .R / .L suffixes when missing, using the selected rule.  
-   - **Duplicate and rename**: Creates renamed copies without modifying original bones.  
+   - **Assign Left/Right Identifiers**: Appends .R / .L suffixes when missing, using the selected rule.  
+   - **Duplicate and Rename**: Creates renamed copies without modifying original bones.  
      - Duplicated bones will lose their parent relationship, so manual re-parenting is required.  
-   - **X-Mirror selected bones**: Available only when duplicating.  
+   - **Mirror Selected Bones on X-axis**: Available only when duplicating.  
      - For DIVA models, set this to **DIVA mode**.  
-3. Click the **Invert selected bones** button to rename based on the rule set and selected options.  
+3. Click the **Invert Left/Right Bone Names** button to rename based on the rule set and selected options.  
    - If no options are checked, only the side suffix will be inverted.  
    - Clicking the bone icon will auto-select a connected bone chain.
 
 ### Other Rename Tools – How to Use  
 Tools for renaming bones and vertex groups so Blender can recognize symmetry.  
 Execute in Object Mode with the target armature selected.  
-- **Apply Symmetry**: Appends Blender-style `.R / .L` suffixes to DIVA-style side identifiers in bone or vertex group names.  
+- **Apply Symmetry Renaming**: Appends Blender-style `.R / .L` suffixes to DIVA-style side identifiers in bone or vertex group names.  
   - If mesh objects are linked to the armature, vertex group names will be updated as well.  
   - In Edit Mode, only selected bones will be affected.  
-- **Remove Symmetry**: Removes `.R / .L` suffixes added via Apply Symmetry.  
+- **Remove Symmetry Renaming**: Removes `.R / .L` suffixes added via Apply Symmetry.  
   - Works on selected armatures or meshes.  
   - In Edit Mode, only selected bones will be affected.
 
