@@ -49,13 +49,13 @@ Blender標準アドオンである"**FBX format**"を必ず有効化してくだ
 Supports importing and exporting DIVA models in FBX format.  
 Requires the built-in Blender addon "FBX format" to be enabled.  
 
-### Blend File Saver
+### How to Use - Blend File Saver
 
 
 
-### FBX Data Importer
+### How to Use - FBX Data Importer
 
 
 
-### FBX Data Exporter
+### How to Use FBX Data Exporter
 
