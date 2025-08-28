@@ -15,11 +15,12 @@ DIVAのモデル編集に活用するBlenderアドオン集。
   - ボーンを簡単に移植するためのツール。
   - 現在開発中です。
 
+- **FBX Operation Pack**  
+  - DIVAモデルのFBXのインポートとエクスポートをサポートするツール。
+  - Blender標準アドオンである"**FBX format**"導入必須です。
+
 - **Mesh Weight Reflector**
   - 選択したメッシュの鏡像反転版を作成するツール。  
-
-- **Splite Mirror Weight**
-  - 更新終了。後継ツールは**Mesh Weight Reflector**です。
 
 
 
@@ -60,11 +61,12 @@ Verified on **Blender 3.6**.
   - Simplifies the process of transferring bones between armatures.
   - Currently under development.
 
+- **FBX Operation Pack**
+  - Supports importing and exporting DIVA models in FBX format.  
+  - Requires the built-in Blender add-on **"FBX format"** to be enabled.  
+
 - **Mesh Weight Reflector**  
   - Generates a mirror-image mesh with reflected vertex weights.  
-
-- **Splite Mirror Weight**  
-  - Discontinued. The successor is **Mesh Weight Reflector**.
 
 
 
