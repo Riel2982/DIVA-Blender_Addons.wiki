@@ -80,7 +80,7 @@ You can easily access it from the "DIVA" tab in the Sidebar.
   - Check this option to save the data as a **JSON file** instead.  
 
 
-### How to Use – Bone Data Checker  
+### How to Use : Bone Data Checker  
 1. In Object Mode, **select the armature from which you want to retrieve bone data**.  
 2. In the **Bone Data Checker** section, click the **Export Bone Data** button.  
    It will switch to Edit Mode and display a list of bone names.  
