@@ -71,7 +71,7 @@
    - ボーンを出力データに含めるのを忘れないでください。  
   
   
-#### 出力オプション
+#### **出力オプション**
 - **カーソルアイコン** : 選択したデータのみ出力
 - **目のアイコン** : 表示中のデータのみ出力
 - **コレクションアイコン** : アクティブコレクションに入っているデータのみ出力  
@@ -89,77 +89,33 @@
 Supports importing and exporting DIVA models in FBX format.  
 Requires the built-in Blender addon "FBX format" to be enabled.  
 
-### How to Use - Blend File Saver
+### How to Use : Blend File Saver
 1. 
-   - 
-   -  
-      -
 2. 
-   - 
-   -
 3. 
-   - 
-   - 
-   -   
-     -   
-       -  
-       -  
-     -   
-       -   
-       -   
-         -  
-     -  
-       -   
-   -   
-     -   
-       -  
-       -  
-     -  
-       -  
-         -  
-       -   
 4. 
-   - 
-   -   
-     -  
+
+#### **External data storage method Options**
 
 
 
-
-### How to Use - FBX Data Importer
+### How to Use : FBX Data Importer
 1. 
 2.
-   - 
 
-
-#### Setting Options
--   
-  -  
-  -  
-    -  
--   
-  -   
-    -  
-    -  
-  -   
+#### **Setting Options**
 
 
 
-### How to Use FBX Data Exporter
+
+### How to Use : FBX Data Exporter
 1. 
-   -   
-     -   
 2. 
-   -  
-     -   
 3. 
-   -   
-   -   
-   - 
-   -   
-     -
 4. 
-   - 
+ 
+
+#### **Export Options**
 
 
    
