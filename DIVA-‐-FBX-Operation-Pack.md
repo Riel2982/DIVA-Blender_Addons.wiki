@@ -90,10 +90,23 @@ Supports importing and exporting DIVA models in FBX format.
 Requires the built-in Blender addon "FBX format" to be enabled.  
 
 ### How to Use : Blend File Saver
-1. 
-2. 
-3. 
-4. 
+1. Enter the name of the Blend file to save.
+   - If the Blend file has already been saved, the filename is auto-filled.
+   - Enabling **“Auto Numbering”** will automatically append a number to the filename.
+2. Specify the save location.
+   - Click the folder icon to open the directory selection dialog.
+   - You can also enter the path directly in the text box.
+   - If the Blend file has already been saved, the path is auto-filled.
+3. If needed, adjust how external data is stored.
+   - Expand the **“External data storage method selection”** section and select the desired settings.
+   - If no changes are required, you may leave the default values.
+   - If the Blend file is unsaved, both Pack Mode and Path Mode default to **“Auto / Mixed”**.
+   - If the Blend file is saved, the modes are auto-selected based on the file’s current state.
+4. Click the **“Save Blend File”** button to save.
+   - If no save location is set, a dialog will prompt you to choose one.
+   - Blend files saved using this addon (including auto-numbered saves) will not appear in the “Recent Files” list.
+     - Reopening the file will add it to the list.
+
 
 #### **External data storage method Options**
 
