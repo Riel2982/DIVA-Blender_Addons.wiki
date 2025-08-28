@@ -134,12 +134,22 @@ Requires the built-in Blender addon "FBX format" to be enabled.
 
 
 ### How to Use : FBX Data Importer
-1. 
-2.
+1. Select import options as needed.
+2. Click the **“Import FBX Data”** button and choose the FBX file to import.
+   - The imported armature will be named based on the selected FBX filename.
+
 
 #### **Setting Options**
-
-
+- "**Import Custom Normals**"
+   - Recommended to keep ON.
+   - If the model appears distorted, try importing again with this OFF.
+      - If face normals are broken after re-import, select the affected faces and run “Recalculate Normals” (Shift+N).
+- "**Import into New Collection**"
+   - Imports the FBX data into a new collection.
+      - The collection is created under the Scene Collection or inside the active collection.
+      - The collection name matches the FBX filename.
+      - 
+   - If OFF, the data is imported directly into the scene.
 
 
 ### How to Use : FBX Data Exporter
