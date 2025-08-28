@@ -142,13 +142,13 @@ Requires the built-in Blender addon "FBX format" to be enabled.
 #### **Setting Options**
 - "**Import Custom Normals**"
    - Recommended to keep ON.
-   - If the model appears distorted, try importing again with this OFF.
+   - If the model looks incorrect, try importing again with this OFF.
       - If face normals are broken after re-import, select the affected faces and run “Recalculate Normals” (Shift+N).
 - "**Import into New Collection**"
    - Imports the FBX data into a new collection.
       - The collection is created under the Scene Collection or inside the active collection.
       - The collection name matches the FBX filename.
-      - 
+      - Collections allow you to toggle visibility for all contained objects at once, making scene management easier.
    - If OFF, the data is imported directly into the scene.
 
 
