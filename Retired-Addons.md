@@ -1,3 +1,13 @@
+# Retired Addons
+
+このページは現在廃止されたアドオンの情報の過去記録です。  
+
+- **Split Mirror Weight**
+  - 後継アドオンは **Mesh Weight Reflector** です。
+
+---
+
+
 ## DIVA - Split Mirror Weight
 Blender標準機能では対応していない **DIVA独自の左右ボーン名規則** に対応するアドオンです。  
 このアドオンは更新が終了しました。最新版は後継アドオンDIVA - Mesh Weight Reflectorを利用してください。
@@ -26,3 +36,10 @@ Blender標準機能では対応していない **DIVA独自の左右ボーン名
 - **原点超えに対応**
   - ONにすると、両側にメッシュがあるオブジェクトをウエイトも一緒に反転できます。
   - 自動判別と併用できません。
+
+
+
+---
+
+
+
