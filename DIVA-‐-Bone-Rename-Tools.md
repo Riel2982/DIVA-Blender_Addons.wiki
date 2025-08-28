@@ -70,7 +70,7 @@ Blenderがミラーの時に左右を認識してくれるよう、アーマチ�
 A set of utilities for adapting DIVA's unique left/right bone naming conventions to Blender's standard mirror functionality.  
 Access from the "DIVA" tab in the Sidebar.
 
-### How to Use - Rename Selected Bones  
+### How to Use : Rename Selected Bones  
 A tool for renaming a continuous bone chain using DIVA-style sequential naming.  
 Execute in Edit Mode with the target bones selected.  
 1. With bones selected, click the bone icon to auto-select a chain and extract its base name.  
@@ -81,7 +81,7 @@ Execute in Edit Mode with the target bones selected.
    - The count can be adjusted afterward in the operator panel.  
 3. Click the **Execute Sequential Rename** button to apply the naming to the selected bones.
 
-### How to Use - Replace Bone Name  
+### How to Use : Replace Bone Name  
 Use this to replace the base name portion while keeping the numbering unchanged.  
 Execute in Edit Mode with the bones to rename selected.  
 1. Enter the current base name in the left box and the new name in the right box.  
@@ -89,7 +89,7 @@ Execute in Edit Mode with the bones to rename selected.
 2. To remove duplicate suffixes (e.g. `.001`), check the corresponding option.  
 3. Click the **Rename Bones by Specified Name** button to apply the replacement to matching bone names.
 
-### How to Use - Invert Selected Bones  
+### How to Use : Invert Selected Bones  
 A tool to generate mirrored versions of selected bones.  
 Execute in Edit Mode with bones selected.  
 1. Choose a side-identifier rule set from the dropdown menu.  
@@ -104,7 +104,7 @@ Execute in Edit Mode with bones selected.
    - If no options are checked, only the side suffix will be inverted.  
    - Clicking the bone icon will auto-select a connected bone chain.
 
-### How to Use - Other Rename Tools  
+### How to Use : Other Rename Tools  
 Tools for renaming bones and vertex groups so Blender can recognize symmetry.  
 Execute in Object Mode with the target armature selected.  
 - **Apply Symmetry Renaming**: Appends Blender-style `.R / .L` suffixes to DIVA-style side identifiers in bone or vertex group names.  
