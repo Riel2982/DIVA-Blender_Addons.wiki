@@ -51,7 +51,7 @@ Verified on **Blender 3.6**.
 
 - **Bone Position Rotation Scale**  
   - Retrieves bone data (position, rotation, scale, and parent relationships) from Blender's armature system.  
-  - Packaged as a Blender add-on based on code published by Saltlapse ([GitHub repository](https://github.com/Saltlapse/Blender-Mod-Scripts)).
+  - Packaged as a Blender addon based on code published by Saltlapse ([GitHub repository](https://github.com/Saltlapse/Blender-Mod-Scripts)).
 
 - **Bone Rename Tools**  
   - Renames bones to follow DIVA-specific naming conventions.  
