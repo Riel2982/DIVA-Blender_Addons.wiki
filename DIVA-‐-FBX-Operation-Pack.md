@@ -77,7 +77,7 @@
 - **コレクションアイコン** : アクティブコレクションに入っているデータのみ出力  
 
 複数の出力オプションを組み合わせて使用可能です。
- - 例：**目のアイコン**＋**コレクションアイコン**→表示中のデータのうちアクティブコレクション内のデータのみ出力
+ - 例：**目のアイコン**＋**コレクションアイコン** → 表示中のデータのうちアクティブコレクション内のデータのみ出力
   
 
 ---  
@@ -164,6 +164,12 @@ Requires the built-in Blender addon "FBX format" to be enabled.
  
 
 #### **Export Options**
+- **Cursor icon** : Export selected objects only
+- **Eye icon** : Export visible objects only
+- **Collection icon** : Export objects in the active collection only  
+
+You can combine multiple options.
+- Example: **Eye icon** + **Collection icon** → Only visible objects within the active collection will be exported.
 
 
    
