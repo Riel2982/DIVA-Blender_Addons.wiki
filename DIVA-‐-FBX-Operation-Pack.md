@@ -80,17 +80,82 @@ Blender標準アドオンである"**FBX format**"を必ず有効化してくだ
   
   
 
-##DIVA - FBX Operation Pack(English)  
+## DIVA - FBX Operation Pack(English)  
 Supports importing and exporting DIVA models in FBX format.  
 Requires the built-in Blender addon "FBX format" to be enabled.  
 
 ### How to Use - Blend File Saver
+1. 
+   - 
+   -
+      -
+2. 
+   - 
+   -
+3. 
+   - 
+   - 
+   - 
+     - 
+       -
+       -
+     - 
+       - 
+       - 
+         -
+     -
+       - 
+   - 
+     - 
+       -
+       -
+     -
+       -
+         -
+       - 
+4. 
+   - 
+   - 
+     -  
+
 
 
 
 ### How to Use - FBX Data Importer
+1. 
+2.
+   - 
+
+
+#### Setting Options
+- 
+  -
+  -
+    -
+- 
+  - 
+    -
+    -
+  - 
 
 
 
 ### How to Use FBX Data Exporter
+1. 
+   - 
+     - 
+2. 
+   -
+     - 
+3. 
+   - 
+   - 
+   - 
+   - 
+     -
+4. 
+   - 
+
+
+   
 
