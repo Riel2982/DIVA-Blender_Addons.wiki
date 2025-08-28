@@ -121,7 +121,10 @@ Requires the built-in Blender addon "FBX format" to be enabled.
   - "**Auto / Mixed**" : Leaves the current packing state unchanged.
     - Auto-selected if the file contains both packed and unpacked data.
 - **Path Mode** : Controls how file paths to external data are stored.
-  - "**Make Paths Relative**" : Records full file paths.  
+  - "**Make Paths Relative**" : 
+
+
+  - "**Make Paths Absolute**" : Records full file paths.  
      - Moving the Blend file won’t break links, but moving external files will.
      - Auto-selected if the current file uses absolute paths.
 
