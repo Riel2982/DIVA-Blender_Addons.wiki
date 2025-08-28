@@ -153,10 +153,14 @@ Requires the built-in Blender addon "FBX format" to be enabled.
 
 
 ### How to Use : FBX Data Exporter
-1. 
-2. 
-3. 
-4. 
+1. Enter the name of the FBX file to save.
+   - Enabling **“Auto Numbering ”** will automatically append a number to the filename.
+2. To export to the same folder as the Blend file, enable **“Save in the same location as the blend file”**.
+   - If disabled, a dialog will prompt you to choose a location when exporting.
+      - The dialog will also appear if the Blend file has not been saved.
+3. If you want to export only part of the scene, configure the **“Export Options”**.
+4. Click the **“Export FBX Data”** button to export the file.
+   - Make sure bones are included in the export.
  
 
 #### **Export Options**
