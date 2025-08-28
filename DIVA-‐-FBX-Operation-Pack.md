@@ -87,7 +87,7 @@ Requires the built-in Blender addon "FBX format" to be enabled.
 ### How to Use - Blend File Saver
 1. 
    - 
-   -
+   -  
       -
 2. 
    - 
@@ -95,27 +95,27 @@ Requires the built-in Blender addon "FBX format" to be enabled.
 3. 
    - 
    - 
-   - 
-     - 
-       -
-       -
-     - 
-       - 
-       - 
-         -
-     -
-       - 
-   - 
-     - 
-       -
-       -
-     -
-       -
-         -
-       - 
+   -   
+     -   
+       -  
+       -  
+     -   
+       -   
+       -   
+         -  
+     -  
+       -   
+   -   
+     -   
+       -  
+       -  
+     -  
+       -  
+         -  
+       -   
 4. 
    - 
-   - 
+   -   
      -  
 
 
@@ -128,30 +128,30 @@ Requires the built-in Blender addon "FBX format" to be enabled.
 
 
 #### Setting Options
-- 
-  -
-  -
-    -
-- 
-  - 
-    -
-    -
-  - 
+-   
+  -  
+  -  
+    -  
+-   
+  -   
+    -  
+    -  
+  -   
 
 
 
 ### How to Use FBX Data Exporter
 1. 
-   - 
-     - 
+   -   
+     -   
 2. 
-   -
-     - 
+   -  
+     -   
 3. 
+   -   
+   -   
    - 
-   - 
-   - 
-   - 
+   -   
      -
 4. 
    - 
