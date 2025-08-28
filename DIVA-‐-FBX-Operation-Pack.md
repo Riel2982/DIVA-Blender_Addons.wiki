@@ -109,7 +109,17 @@ Requires the built-in Blender addon "FBX format" to be enabled.
 
 
 #### **External data storage method Options**
+- **Pack Mode** : Controls whether external data is embedded in the Blend file.
+  - "**Pack Resources**" : Embeds all external data into the Blend file.
+    - Prevents broken links when moving or sharing the file, but increases file size.
+    - Auto-selected if the current file is already packed.
 
+- "**Unpack Resources**" : Unpacks external data from the Blend file.
+  - Auto-selected if the current file is unpacked.
+  - If Blender’s auto-pack feature is enabled, this option may be overridden.
+    - Enable **“Disable Auto Pack”** to prevent automatic packing during save.
+- "**Auto / Mixed**" : Leaves the current packing state unchanged.
+  - Auto-selected if the file contains both packed and unpacked data.
 
 
 ### How to Use : FBX Data Importer
