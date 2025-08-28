@@ -1,6 +1,6 @@
 ## DIVA - FBX Operation Pack  
 これは**DIVAモデル用のFBXデータをインポート・エクスポートするサポート**を行うアドオンです。  
-使用まえにBlender標準アドオン"**FBX format**"を必ず有効化してください。  
+使用前にBlender標準アドオン"**FBX format**"を必ず有効化してください。  
 
 ### Blend File Saverの使い方
 1. **保存するBlendファイル名**を入力します。
