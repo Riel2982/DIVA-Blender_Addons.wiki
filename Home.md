@@ -33,12 +33,12 @@ DIVAのモデル編集に活用するBlenderアドオン集。
   - 更新完了後はblenderを再起動して下さい。再起動されるまで更新が反映されません。
   - 識別子設定ファイルは引き継がれますが、それ以外のファイルがアドオンフォルダに入っていた場合、不要ファイル扱いで削除される可能性があります。
 - **アドオンフォルダを開く**ボタンでアドオンがインストールされているフォルダを開くことができます。
+- GitHubでアドオンが更新された時は、最新版のバージョンとダウンロードボタンを含む通知がプリファレンス画面に表示されます。通知は「更新を確認」または「インストール」後に自動的に非表示になります。
 - **ZIP保存先フォルダパス**にパスを指定すると更新ファイル候補リストから指定した場所にある各アドオンのZIPファイルを選択できるようになります。
   - **AZ**ボタンを押すとリストが名前順ソートに切り替わります。もう一度押すと逆順ソートになります。
   - **砂時計**ボタンを押すとリストが日時順ソートに切り替わります。もう一度押すと逆順ソートになります。
   - **🔁**ボタンを押すとリストが最新のものに更新されます。リストが白紙の時もこのボタンを押してください。  
 
-- 更新がある場合、最新版のバージョンとダウンロードボタンを含む通知がプリファレンス画面に表示されます。通知は「更新を確認」または「インストール」後に自動的に非表示になります。
 
 
 
@@ -88,10 +88,12 @@ Addons can be checked and installed from the Blender preferences panel.
 
 - Click **Open Addon Folder** to view the installation directory for the add-ons.
 
+- When an update is available, a notification appears in the preferences panel showing the latest version and a download button. The notification is automatically hidden after checking for updates or installing.
+
 - Specify a path in the **ZIP File Storage Path** field to browse update ZIPs from that location.
 
   - Click the **AZ** button to sort the list alphabetically (toggle ascending/descending).
   - Click the **Hourglass** button to sort by modified date (toggle ascending/descending).
   - Click the **🔁 Refresh** button to reload the list—especially useful when the list appears empty.
 
-- When an update is available, a notification appears in the preferences panel showing the latest version and a download button. The notification is automatically hidden after checking for updates or installing.
+
