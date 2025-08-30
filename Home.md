@@ -38,6 +38,9 @@ DIVAのモデル編集に活用するBlenderアドオン集。
   - **砂時計**ボタンを押すとリストが日時順ソートに切り替わります。もう一度押すと逆順ソートになります。
   - **🔁**ボタンを押すとリストが最新のものに更新されます。リストが白紙の時もこのボタンを押してください。  
 
+- 更新がある場合、最新版のバージョンとダウンロードボタンを含む通知がプリファレンス画面に表示されます。通知は「更新を確認」または「インストール」後に自動的に非表示になります。
+
+
 
 ---
   
@@ -90,3 +93,5 @@ Addons can be checked and installed from the Blender preferences panel.
   - Click the **AZ** button to sort the list alphabetically (toggle ascending/descending).
   - Click the **Hourglass** button to sort by modified date (toggle ascending/descending).
   - Click the **🔁 Refresh** button to reload the list—especially useful when the list appears empty.
+
+- When an update is available, a notification appears in the preferences panel showing the latest version and a download button. The notification is automatically hidden after checking for updates or installing.
