@@ -9,7 +9,8 @@ DIVAのモデル編集に活用するBlenderアドオン集。
   - Blenderのアーマチュアからボーンデータ（位置・回転・スケール・親ボーン情報）を取得するツール。
   - Saltlapse氏が公開しているコード（[GitHubリポジトリ](https://github.com/Saltlapse/Blender-Mod-Scripts)）のBlenderアドオン化。  
 
-- **Bone Rename Tools**
+- **[Bone Rename Tools](https://github.com/Riel2982/DIVA-Blender_Addons/wiki/DIVA-%E2%80%90-Bone-Rename-Tools#diva---bone-rename-tools)**
+
   - DIVA独自のボーン規則名に合わせてリネームを行う関連ツール。
   - リネームと同時にボーンを複製・反転・追加する機能もあり。
 
@@ -17,11 +18,13 @@ DIVAのモデル編集に活用するBlenderアドオン集。
   - ボーンを簡単に移植するためのツール。
   - 現在開発中です。
 
-- **FBX Operation Pack**  
+- **[FBX Operation Pack](https://github.com/Riel2982/DIVA-Blender_Addons/wiki/DIVA-%E2%80%90-FBX-Operation-Pack#diva---fbx-operation-pack)**  
+
   - DIVAモデルのFBXのインポートとエクスポートをサポートするツール。
   - Blender標準アドオンである"**FBX format**"導入必須です。
 
-- **Mesh Weight Reflector**
+- **[Mesh Weight Reflector](https://github.com/Riel2982/DIVA-Blender_Addons/wiki/DIVA-%E2%80%90-Mesh-Weight-Reflector#diva---mesh-weight-reflector)**
+
   - 選択したメッシュの鏡像反転版を作成するツール。  
 
 
@@ -61,7 +64,8 @@ Verified on **Blender 3.6**.
   - Retrieves bone data (position, rotation, scale, and parent relationships) from Blender's armature system.  
   - Packaged as a Blender addon based on code published by Saltlapse ([GitHub repository](https://github.com/Saltlapse/Blender-Mod-Scripts)).
 
-- **Bone Rename Tools**  
+- **[Bone Rename Tools](https://github.com/Riel2982/DIVA-Blender_Addons/wiki/DIVA-%E2%80%90-Bone-Rename-Tools#diva---bone-rename-toolsenglish)**  
+
   - Renames bones to follow DIVA-specific naming conventions.  
   - Also includes functions to duplicate, mirror, and add bones during renaming.
 
@@ -69,11 +73,13 @@ Verified on **Blender 3.6**.
   - Simplifies the process of transferring bones between armatures.
   - Currently under development.
 
-- **FBX Operation Pack**
+- **[FBX Operation Pack](https://github.com/Riel2982/DIVA-Blender_Addons/wiki/DIVA-%E2%80%90-FBX-Operation-Pack#diva---fbx-operation-packenglish)**
+
   - Supports importing and exporting DIVA models in FBX format.  
   - Requires the built-in Blender add-on **"FBX format"** to be enabled.  
 
-- **Mesh Weight Reflector**  
+- **[Mesh Weight Reflector](https://github.com/Riel2982/DIVA-Blender_Addons/wiki/DIVA-%E2%80%90-Mesh-Weight-Reflector#diva---mesh-weight-reflectorenglish)**  
+
   - Generates a mirror-image mesh with reflected vertex weights.  
 
 
