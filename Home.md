@@ -3,7 +3,9 @@ DIVAのモデル編集に活用するBlenderアドオン集。
 コードは **Microsoft Copilot** および **ChatGPT** を使用して生成され、一部調整が加えられています。  
 **Blender 3.6** にて検証済み。
 
-- **Bone Position Rotation Scale**
+
+- **[Bone Position Rotation Scale](https://github.com/Riel2982/DIVA-Blender_Addons/wiki/DIVA-%E2%80%90-Bone-Position-Rotation-Scale#diva---bone-position-rotation-scale)**
+
   - Blenderのアーマチュアからボーンデータ（位置・回転・スケール・親ボーン情報）を取得するツール。
   - Saltlapse氏が公開しているコード（[GitHubリポジトリ](https://github.com/Saltlapse/Blender-Mod-Scripts)）のBlenderアドオン化。  
 
@@ -54,7 +56,8 @@ The code was generated using **AI tools** including **Microsoft Copilot** and **
 Verified on **Blender 3.6**.
 
 
-- **Bone Position Rotation Scale**  
+- **[Bone Position Rotation Scale](https://github.com/Riel2982/DIVA-Blender_Addons/wiki/DIVA-%E2%80%90-Bone-Position-Rotation-Scale#diva---bone-position-rotation-scaleenglish)**  
+
   - Retrieves bone data (position, rotation, scale, and parent relationships) from Blender's armature system.  
   - Packaged as a Blender addon based on code published by Saltlapse ([GitHub repository](https://github.com/Saltlapse/Blender-Mod-Scripts)).
 
